@@ -64,7 +64,7 @@ $(document).ready(function(){
 });
 </script>
 <?php
-include "upload_foto.php";
+include_once "upload_foto.php";
 
 //jika tombol simpan diklik
 if (isset($_POST['simpan'])) {
